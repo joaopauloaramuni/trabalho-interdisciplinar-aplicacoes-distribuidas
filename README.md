@@ -240,6 +240,94 @@ Você também deverá preencher o formulário de Avaliação dos pares. Você de
 
 -----
 
+#### 🎤 Apresentação Final
+
+##### ⏱️ Regras da apresentação final
+
+1. ⏳ Cada grupo terá **7 (sete) minutos** para realizar a apresentação do trabalho, contemplando todos os tópicos definidos no roteiro de apresentação.
+2. 🕐 O tempo será iniciado no **horário previamente estabelecido** para cada grupo, independentemente de a apresentação começar imediatamente ou de eventuais atrasos na organização dos integrantes ou dos materiais.
+3. 🛑 Ao atingir o limite de 7 minutos, a apresentação será **encerrada imediatamente**, não sendo concedido tempo adicional para finalizar explicações, demonstrações ou considerações finais.
+4. 📋 A avaliação será realizada considerando **exclusivamente o conteúdo efetivamente apresentado** dentro do tempo estabelecido. Tópicos não abordados ou demonstrações não concluídas até o encerramento do tempo não serão considerados na avaliação.
+5. 🔁 Recomenda-se que os grupos **organizem e ensaiem previamente** suas apresentações, distribuindo adequadamente o tempo entre os integrantes e os tópicos, de modo a contemplar os aspectos mais relevantes do produto.
+6. 🧰 É responsabilidade de cada grupo **preparar antecipadamente os materiais necessários**, incluindo slides, ambiente de execução do software, dados para demonstração e, quando aplicável, vídeos previamente gravados.
+
+> ⚠️ **Atenção:** o cumprimento do tempo é de responsabilidade do grupo. A capacidade de apresentar uma solução de forma objetiva, clara e convincente, respeitando o limite estabelecido, também faz parte da avaliação.
+
+##### 🗂️ Tópicos da apresentação final
+
+###### 1️⃣ Problema e oportunidade
+
+Apresente o problema que motivou o desenvolvimento do produto. Explique qual situação, dificuldade ou necessidade vocês identificaram e que pretendem solucionar com o software.
+
+Procurem responder às seguintes questões:
+
+- Qual problema o produto busca resolver?
+- Quem são as pessoas, empresas ou organizações afetadas por esse problema?
+- Como esse problema é resolvido atualmente? Quais são as limitações das soluções existentes?
+- Por que esse problema é relevante e merece uma solução?
+
+> 💡 **Motivação:** convençam a audiência de que existe um problema real e de que há pessoas ou organizações interessadas em encontrar uma solução. Antes de vender o produto, é necessário demonstrar por que ele precisa existir.
+
+###### 2️⃣ Solução proposta
+
+Apresente o produto desenvolvido pelo grupo como a solução para o problema identificado. Expliquem o propósito do software, seus principais objetivos e os benefícios que ele oferece ao público-alvo.
+
+Procurem destacar:
+
+- Qual é a proposta do produto?
+- Quais são seus principais objetivos?
+- Quais benefícios ele proporciona aos usuários?
+- O que diferencia o produto de outras soluções existentes ou de formas tradicionais de resolver o problema?
+
+> 💡 **Motivação:** mostrem que o produto não é apenas um sistema com funcionalidades, mas uma solução que gera valor. A audiência precisa compreender claramente por que alguém utilizaria o software em vez de continuar utilizando as alternativas disponíveis.
+
+###### 3️⃣ Demonstração do produto
+
+Demonstre o software em funcionamento, apresentando suas principais funcionalidades e evidenciando como elas contribuem para solucionar o problema apresentado.
+
+Procurem construir uma demonstração que represente uma **situação real de utilização** do produto, mostrando como um usuário interagiria com o sistema para alcançar determinado objetivo.
+
+Algumas orientações importantes:
+
+- Priorizem a demonstração do software **executando em tempo real**, apresentando as funcionalidades diretamente no sistema.
+- Considerando o tempo limitado de apresentação, selecionem apenas as funcionalidades mais relevantes. Não é necessário apresentar todas as funcionalidades implementadas, nem explorar cada uma delas de maneira aprofundada.
+- Priorizem os recursos que melhor evidenciam a proposta de valor do produto e sua capacidade de resolver o problema identificado.
+- Evitem gastar tempo explicando detalhes de implementação, código-fonte, arquitetura ou tecnologias utilizadas.
+- Caso não seja possível executar o sistema em tempo real, poderão utilizar, excepcionalmente, um vídeo previamente gravado, apresentando as principais funcionalidades do software.
+
+> 💡 **Motivação:** permitam que a audiência visualize o valor do produto na prática. Mais do que descrever o que o sistema faz, demonstrem como ele funciona e como pode facilitar a vida de seus usuários.
+
+###### 4️⃣ Qualidade e confiabilidade
+
+Apresente evidências de que o produto foi desenvolvido com preocupação em relação à sua qualidade e confiabilidade. Para isso, demonstrem os resultados obtidos com a execução dos **testes automatizados** implementados pelo grupo.
+
+A apresentação deve contemplar:
+
+- Prints ou capturas de tela que evidenciem a execução dos testes automatizados.
+- Resultados obtidos, destacando a quantidade de testes executados, aprovados e, quando aplicável, reprovados.
+
+Não é necessário explicar detalhadamente a implementação dos testes ou apresentar código-fonte. O foco deve estar nas evidências de que o grupo se preocupou em verificar o comportamento do software e reduzir a possibilidade de falhas.
+
+> 💡 **Motivação:** transmitam confiança à audiência. Um produto não precisa apenas funcionar durante uma demonstração: também precisa apresentar evidências de que seu comportamento foi verificado e de que existe preocupação com sua qualidade.
+
+###### 5️⃣ Modelo de negócio
+
+Apresente como o produto poderia se transformar em uma oportunidade de negócio. Pensem como empreendedores que desejam transformar o software desenvolvido em uma startup sustentável e economicamente viável.
+
+Procurem responder às seguintes questões:
+
+- Quem seria o cliente que pagaria pelo produto? Ele é o mesmo usuário que utiliza o sistema?
+- Como o software poderia gerar receita? Por meio de assinatura mensal, planos gratuitos e pagos (freemium), licenciamento, cobrança por utilização ou outra estratégia?
+- Quanto vocês cobrariam pelo produto? Apresentem uma estimativa de preço e justifiquem brevemente essa escolha.
+- Qual seria o potencial de mercado? Existem muitos clientes em potencial?
+- Como o negócio poderia crescer? Seria possível expandir para outras cidades, regiões, segmentos ou mercados?
+
+Se possível, apresentem uma estimativa simplificada de faturamento. Por exemplo: se o produto cobrasse R$ 49,90 por mês e conquistasse 100 clientes pagantes, qual seria sua receita mensal?
+
+> 💡 **Motivação:** exercitem a visão empreendedora e compreendam que desenvolver um software também envolve pensar em sua sustentabilidade financeira. Uma boa solução precisa encontrar pessoas dispostas a utilizá-la e, principalmente, um modelo pelo qual seja possível gerar receita.
+
+-----
+
 ##### 📊 Tendências e pesquisas
 
 ###### 📈 Relatórios e estudos sobre o mercado de tecnologia e comportamento de desenvolvedores  
